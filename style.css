@@ -1,0 +1,86 @@
+body {
+    background-image: url(background.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h2, h3, h4 {
+    text-decoration: underline;
+}
+
+h3, th, td {
+    color: rgb(255, 255, 255);
+}
+
+.flexbox,
+.flexbox0 {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    width: auto;
+    transition: 0.5s;
+}
+
+.container ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.table {
+    width: 100%;
+    border: 5px solid black;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+section#FORM, .flexbox {
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+    padding: 0;
+    margin: auto;
+}
+
+.placeholder {
+    width: 30px;
+    height: 20px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+select#années {
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 20px;
+}
+textarea{
+  border: solid;
+}
+button{
+    border-radius: 20px;
+}
+button:hover{
+    background-color: grey;
+    cursor: pointer;
+}
+button:active{
+    background-color: greenyellow;
+}
